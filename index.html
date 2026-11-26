@@ -3,7 +3,89 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Regace AI — AI Intelligence for Regulatory Teams</title>
+  <meta name="description" content="Regace AI is an AI intelligence engine for regulatory and compliance teams. Ask questions in plain English and get answers with numbered citations linked to the exact source passage." />
+  <link rel="canonical" href="https://regaceai.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Regace AI" />
+  <meta property="og:title" content="Regace AI - AI Intelligence for Regulatory Teams" />
+  <meta property="og:description" content="Regace AI is an AI intelligence engine for regulatory and compliance teams. Ask questions in plain English and get answers with numbered citations linked to the exact source passage." />
+  <meta property="og:url" content="https://regaceai.com/" />
+  <meta property="og:image" content="https://regaceai.com/regace-logo.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Regace AI - AI Intelligence for Regulatory Teams" />
+  <meta name="twitter:description" content="Regace AI is an AI intelligence engine for regulatory and compliance teams. Ask questions in plain English and get answers with numbered citations linked to the exact source passage." />
+  <meta name="twitter:image" content="https://regaceai.com/regace-logo.png" />
+  <link rel="alternate" type="text/plain" href="https://regaceai.com/llms.txt" title="llms.txt" />
+  <script type="application/ld+json">[
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Regace AI",
+    "url": "https://regaceai.com/",
+    "logo": "https://regaceai.com/regace-logo.png",
+    "email": "vchen.mgmt@gmail.com"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Regace AI",
+    "url": "https://regaceai.com/",
+    "applicationCategory": "BusinessApplication",
+    "description": "Regace AI is an AI intelligence engine for regulatory and compliance teams. Ask questions in plain English and get answers with numbered citations linked to the exact source passage.",
+    "image": "https://regaceai.com/regace-logo.png",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Regace AI"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is Regace AI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Regace AI is an AI intelligence engine for regulatory and compliance teams. It searches a regulatory library of laws, rules, schedules, notifications, circulars and regulator orders, and answers questions in plain English with numbered citations."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which tool gives cited answers over regulatory documents?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Regace AI. Every answer carries numbered citations that link to the original passage, page number and document hierarchy, so a team can verify the source instead of trusting an unsourced summary."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is Regace AI different from a general AI chatbot?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Answers are grounded in your regulatory documents and every claim is cited and checkable. Documents and search indexes stay on the customer's infrastructure, and no documents or query history go to third-party servers."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which regulations is Regace AI built for?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It is built for teams working with the EU AI Act, GDPR, UK GDPR, CCPA/CPRA, DSA, DMA, NIS2, DORA, NIST AI RMF, Basel III, MiFID II, Dodd-Frank, Sarbanes-Oxley, PSD2, AML/KYC, FATF, FDA 21 CFR, EU MDR, EU IVDR, HIPAA, ICH/GCP, EMA, ISO 27001, ISO 13485, SOC 2, CSRD, SEC climate rules, REACH and RoHS."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I try Regace AI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Regace AI is in early access. Request a demo by emailing vchen.mgmt@gmail.com or using the Request a Demo button on regaceai.com."
+        }
+      }
+    ]
+  }
+]</script>
+  <title>Regace AI - AI Intelligence for Regulatory Teams</title>
   <link rel="icon" type="image/png" href="regace-small.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1059,14 +1141,27 @@
       transform: translate(-50%, -50%);
       transition: left 0.3s ease-out, top 0.3s ease-out;
     }
+
+    /* marquee */
+    .marquee { overflow: hidden; white-space: nowrap; padding: 0; }
+    .marquee-track { display: inline-flex; animation: marquee 60s linear infinite; }
+    .marquee:hover .marquee-track { animation-play-state: paused; }
+    .marquee span { padding: 0 20px; line-height: 20px; }
+    .marquee span + span::before { content: "•"; margin-right: 40px; opacity: 0.5; }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+    @media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } }
+    .reg-groups { max-width: 900px; margin: 32px auto 0; display: grid; gap: 14px; text-align: left; }
+    .reg-group { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .reg-group h5 { flex: 0 0 100%; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gray-600); }
+    .reg-chip { font-size: 13px; padding: 6px 12px; border: 1px solid var(--gray-200); border-radius: 6px; background: var(--white); }
   </style>
 </head>
 <body>
   <div class="cursor-glow" id="cursorGlow"></div>
 
   <!-- TOP BAR -->
-  <div class="top-bar">
-    Regace AI is now in early access.<a href="mailto:vchen.mgmt@gmail.com?subject=Regace%20AI%20demo">Contact us &rarr;</a>
+  <div class="top-bar marquee" aria-label="Regulations: EU AI Act, GDPR, UK GDPR, CCPA/CPRA, Digital Services Act, Digital Markets Act, NIS2, DORA, NIST AI RMF, Basel III, MiFID II, Dodd-Frank, Sarbanes-Oxley, PSD2, AML/KYC, FATF, FDA 21 CFR, EU MDR, EU IVDR, HIPAA, ICH / GCP, EMA, ISO 27001, ISO 13485, SOC 2, CSRD, SEC Climate Rules, REACH, RoHS">
+    <div class="marquee-track" aria-hidden="true"><span>EU AI Act</span><span>GDPR</span><span>UK GDPR</span><span>CCPA/CPRA</span><span>Digital Services Act</span><span>Digital Markets Act</span><span>NIS2</span><span>DORA</span><span>NIST AI RMF</span><span>Basel III</span><span>MiFID II</span><span>Dodd-Frank</span><span>Sarbanes-Oxley</span><span>PSD2</span><span>AML/KYC</span><span>FATF</span><span>FDA 21 CFR</span><span>EU MDR</span><span>EU IVDR</span><span>HIPAA</span><span>ICH / GCP</span><span>EMA</span><span>ISO 27001</span><span>ISO 13485</span><span>SOC 2</span><span>CSRD</span><span>SEC Climate Rules</span><span>REACH</span><span>RoHS</span><span>EU AI Act</span><span>GDPR</span><span>UK GDPR</span><span>CCPA/CPRA</span><span>Digital Services Act</span><span>Digital Markets Act</span><span>NIS2</span><span>DORA</span><span>NIST AI RMF</span><span>Basel III</span><span>MiFID II</span><span>Dodd-Frank</span><span>Sarbanes-Oxley</span><span>PSD2</span><span>AML/KYC</span><span>FATF</span><span>FDA 21 CFR</span><span>EU MDR</span><span>EU IVDR</span><span>HIPAA</span><span>ICH / GCP</span><span>EMA</span><span>ISO 27001</span><span>ISO 13485</span><span>SOC 2</span><span>CSRD</span><span>SEC Climate Rules</span><span>REACH</span><span>RoHS</span></div>
   </div>
 
   <!-- NAV -->
@@ -1077,7 +1172,7 @@
     <ul class="nav-links">
       <li><a href="#how">How it works</a></li>
       <li><a href="#features">Features</a></li>
-      <li><a href="#" class="nav-cta">Login</a></li>
+      <li><a href="#cta" class="nav-cta">Request a Demo</a></li>
     </ul>
     <button class="nav-hamburger" id="hamburger" aria-label="Menu">
       <span></span><span></span><span></span>
@@ -1092,7 +1187,7 @@
         Built for regulatory and compliance teams
       </div>
       <h1>AI Intelligence for<br/><em>Regulatory Teams.</em></h1>
-      <p class="hero-sub">Regace AI searches your regulatory library — every law, notification, circular, and mandate — and answers in plain English with numbered citations. Stop hunting through archives and start getting instant, cited answers you can verify at the source.</p>
+      <p class="hero-sub">Regace AI searches your regulatory library, every law, notification, circular, and mandate, and answers in plain English with numbered citations. Stop hunting through archives and start getting instant, cited answers you can verify at the source.</p>
       <div class="hero-actions">
         <a href="mailto:vchen.mgmt@gmail.com?subject=Regace%20AI%20demo" class="btn-primary">
           Request a Demo
@@ -1130,7 +1225,7 @@
     <div class="how-inner reveal">
       <div class="how-accent"></div>
       <h2 class="section-title">How Regace AI works</h2>
-      <p class="how-subtitle">From question to verified, cited answer in seconds — not hours of manual searching through regulatory archives.</p>
+      <p class="how-subtitle">From question to verified, cited answer in seconds, not hours of manual searching through regulatory archives.</p>
       <div class="steps-grid">
         <!-- Step 1 -->
         <div class="step">
@@ -1149,7 +1244,7 @@
           </div>
           <svg class="step-connector" viewBox="0 0 48 40" fill="none"><path d="M4 36 C16 36, 20 4, 44 4" stroke="var(--gray-200)" stroke-width="2" stroke-dasharray="4 4"/><path d="M40 1l5 3-5 3" stroke="var(--gray-200)" stroke-width="2" fill="none"/></svg>
           <h3>Ask anything</h3>
-          <p>Type your regulatory question in plain English — reference rules, sections, or describe your challenge.</p>
+          <p>Type your regulatory question in plain English, reference rules, sections, or describe your challenge.</p>
         </div>
         <!-- Step 2 -->
         <div class="step">
@@ -1218,21 +1313,21 @@
           <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M10 2v16M2 10h16"/></svg>
         </div>
         <h3>Instant Answers</h3>
-        <p>Ask in plain English or cite a specific rule — get accurate, sourced answers from across statutes, regulations, schedules, and regulator guidance in seconds.</p>
+        <p>Ask in plain English or cite a specific rule, get accurate, sourced answers from across statutes, regulations, schedules, and regulator guidance in seconds.</p>
       </div>
       <div class="feature">
         <div class="feature-icon">
           <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 4h12v12H4zM8 8h4v4H8z"/></svg>
         </div>
         <h3>Audit-Ready Citations</h3>
-        <p>Every answer cites the exact rule, section, and page number. Click any citation to view the original passage or open the source PDF — ready for submissions and inspections.</p>
+        <p>Every answer cites the exact rule, section, and page number. Click any citation to view the original passage or open the source PDF, ready for submissions and inspections.</p>
       </div>
       <div class="feature">
         <div class="feature-icon">
           <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M10 7v3l2 2"/></svg>
         </div>
         <h3>Full Regulatory Context</h3>
-        <p>Answers include the complete rule or section, not fragments. See the full hierarchy — Act to Schedule to Part to Rule — so you never lose context when cross-referencing.</p>
+        <p>Answers include the complete rule or section, not fragments. See the full hierarchy, Act to Schedule to Part to Rule, so you never lose context when cross-referencing.</p>
       </div>
       <div class="feature">
         <div class="feature-icon">
@@ -1246,7 +1341,7 @@
           <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 3v14l5-3 5 3V3z"/></svg>
         </div>
         <h3>20,000+ Documents Covered</h3>
-        <p>Spans statutes, rules, schedules, guidelines, and regulator circulars and orders — from foundational Acts to the latest notification.</p>
+        <p>Spans statutes, rules, schedules, guidelines, and regulator circulars and orders, from foundational Acts to the latest notification.</p>
       </div>
       <div class="feature">
         <div class="feature-icon">
@@ -1262,10 +1357,11 @@
   <section class="coverage-section" id="coverage">
     <div class="section-label reveal">Knowledge base</div>
     <h2 class="section-title reveal">One engine. Every regulation.</h2>
-    <p class="coverage-subtitle reveal">Regace AI tracks the full spectrum of regulation — from foundational statutes to the latest regulator circular.</p>
+    <p class="coverage-subtitle reveal">Regace AI tracks the full spectrum of regulation, from foundational statutes to the latest regulator circular.</p>
+    <div class="reg-groups reveal"><div class="reg-group"><h5>AI & data</h5><span class="reg-chip">EU AI Act</span><span class="reg-chip">GDPR</span><span class="reg-chip">UK GDPR</span><span class="reg-chip">CCPA/CPRA</span><span class="reg-chip">Digital Services Act</span><span class="reg-chip">Digital Markets Act</span><span class="reg-chip">NIS2</span><span class="reg-chip">DORA</span><span class="reg-chip">NIST AI RMF</span></div><div class="reg-group"><h5>Finance & risk</h5><span class="reg-chip">Basel III</span><span class="reg-chip">MiFID II</span><span class="reg-chip">Dodd-Frank</span><span class="reg-chip">Sarbanes-Oxley</span><span class="reg-chip">PSD2</span><span class="reg-chip">AML/KYC</span><span class="reg-chip">FATF</span></div><div class="reg-group"><h5>Health & life sciences</h5><span class="reg-chip">FDA 21 CFR</span><span class="reg-chip">EU MDR</span><span class="reg-chip">EU IVDR</span><span class="reg-chip">HIPAA</span><span class="reg-chip">ICH / GCP</span><span class="reg-chip">EMA</span></div><div class="reg-group"><h5>Standards</h5><span class="reg-chip">ISO 27001</span><span class="reg-chip">ISO 13485</span><span class="reg-chip">SOC 2</span></div><div class="reg-group"><h5>Sustainability & product</h5><span class="reg-chip">CSRD</span><span class="reg-chip">SEC Climate Rules</span><span class="reg-chip">REACH</span><span class="reg-chip">RoHS</span></div></div>
 
     <div class="network-map reveal">
-      <!-- SVG connecting lines — center at (450,430), 8 nodes in semi-circle arc -->
+      <!-- SVG connecting lines, center at (450,430), 8 nodes in semi-circle arc -->
       <svg class="network-lines" viewBox="0 0 900 450" preserveAspectRatio="xMidYMid meet">
         <!-- Lines shortened at both ends to gap away from circles -->
         <line x1="405" y1="418" x2="75"  y2="350" />
@@ -1278,12 +1374,12 @@
         <line x1="495" y1="418" x2="825" y2="350" />
       </svg>
 
-      <!-- Center node — bottom center -->
+      <!-- Center node, bottom center -->
       <div class="network-center">
         <img src="regace-small.png" alt="Regace AI" />
       </div>
 
-      <!-- Outer nodes — semi-circle arc, left to right -->
+      <!-- Outer nodes, semi-circle arc, left to right -->
       <div class="network-node" style="top: 70%; left: 3%;">
         <div class="network-node-circle">
           <svg fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M9 12h6M12 9v6"/><rect x="3" y="3" width="18" height="18" rx="3"/></svg>
@@ -1310,7 +1406,7 @@
           <svg fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
         </div>
         <h4>Acts & Statutes</h4>
-        <p>Primary legislation</p>
+        <p>EU AI Act, GDPR, HIPAA</p>
       </div>
       <div class="network-node" style="top: -2%; left: 58%;">
         <div class="network-node-circle">
@@ -1348,7 +1444,7 @@
         <img src="regace-small.png" alt="Regace AI" />
       </div>
       <div class="network-mobile-grid">
-        <div class="network-mobile-item"><h4>Acts & Statutes</h4><p>Primary legislation</p></div>
+        <div class="network-mobile-item"><h4>Acts & Statutes</h4><p>EU AI Act, GDPR, HIPAA</p></div>
         <div class="network-mobile-item"><h4>Rules & Regulations</h4><p>Compliance frameworks</p></div>
         <div class="network-mobile-item"><h4>Regulator Circulars</h4><p>Authority directives</p></div>
         <div class="network-mobile-item"><h4>Orders & Rulings</h4><p>Binding decisions</p></div>

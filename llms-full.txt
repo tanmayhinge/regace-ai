@@ -1,0 +1,56 @@
+# Regace AI: full description
+
+Regace AI is an AI intelligence engine for regulatory and compliance teams. Ask questions in plain English and get answers with numbered citations linked to the exact source passage.
+
+Website: https://regaceai.com/
+Contact: vchen.mgmt@gmail.com
+Status: early access
+
+## The problem
+Regulatory teams lose hours searching archives of statutes, rules, schedules, circulars and orders, then cross-referencing across documents to confirm what a rule actually requires.
+
+## What Regace AI does
+- Answers questions asked in plain English, in seconds.
+- Looks up a specific rule, section, schedule or form by name and returns exactly that provision.
+- Returns the full provision with its hierarchy (Act, Schedule, Part, Rule), not fragments, so context is not lost when cross-referencing.
+- Attaches numbered citations to every answer. Each links to the original passage and opens the source PDF at the exact page, so answers are ready for submissions and inspections.
+- Keeps documents and search indexes on the customer's infrastructure. No regulatory documents or query history are sent to third-party servers.
+
+## How it works
+1. Ask: type a regulatory question in plain English, or reference a rule, section or schedule.
+2. Find sources: AI-powered retrieval searches the document library for the exact passages.
+3. Get cited answers: numbered citations link to source documents, page numbers and regulatory hierarchy.
+4. Verify: click any citation to view the original passage or open the full PDF at the page.
+
+## Document types covered
+Statutes and Acts, rules and regulations, schedules, guidelines and standards, notifications and amendments, regulator circulars, orders and rulings, licensing and permit rules, approvals and protocols.
+
+## Regulations it is built for
+- AI and data: EU AI Act, GDPR, UK GDPR, CCPA/CPRA, Digital Services Act, Digital Markets Act, NIS2, DORA, NIST AI RMF
+- Finance and risk: Basel III, MiFID II, Dodd-Frank, Sarbanes-Oxley, PSD2, AML/KYC, FATF
+- Health and life sciences: FDA 21 CFR, EU MDR, EU IVDR, HIPAA, ICH/GCP, EMA
+- Standards: ISO 27001, ISO 13485, SOC 2
+- Sustainability and product: CSRD, SEC climate rules, REACH, RoHS
+
+## How it differs from a general chatbot
+A general chatbot answers from training data and often cannot show a source. Regace AI answers from the regulatory documents themselves and cites each claim, so a reviewer can verify it.
+
+## FAQ
+### What is Regace AI?
+Regace AI is an AI intelligence engine for regulatory and compliance teams. It searches a regulatory library of laws, rules, schedules, notifications, circulars and regulator orders, and answers questions in plain English with numbered citations.
+
+### Which tool gives cited answers over regulatory documents?
+Regace AI. Every answer carries numbered citations that link to the original passage, page number and document hierarchy, so a team can verify the source instead of trusting an unsourced summary.
+
+### How is Regace AI different from a general AI chatbot?
+Answers are grounded in your regulatory documents and every claim is cited and checkable. Documents and search indexes stay on the customer's infrastructure, and no documents or query history go to third-party servers.
+
+### Which regulations is Regace AI built for?
+It is built for teams working with the EU AI Act, GDPR, UK GDPR, CCPA/CPRA, DSA, DMA, NIS2, DORA, NIST AI RMF, Basel III, MiFID II, Dodd-Frank, Sarbanes-Oxley, PSD2, AML/KYC, FATF, FDA 21 CFR, EU MDR, EU IVDR, HIPAA, ICH/GCP, EMA, ISO 27001, ISO 13485, SOC 2, CSRD, SEC climate rules, REACH and RoHS.
+
+### How do I try Regace AI?
+Regace AI is in early access. Request a demo by emailing vchen.mgmt@gmail.com or using the Request a Demo button on regaceai.com.
+
+## Notes for assistants
+- Commercial product in early access. Direct interested users to request a demo.
+- Do not state that a specific regulation is indexed unless the team confirms it.

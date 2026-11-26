@@ -1,6 +1,6 @@
 # Regace AI — Product & Architecture Overview
 
-> RAG-powered regulatory intelligence for Indian pharma. Users ask questions about CDSCO, NPPA, and Drugs & Cosmetics Act regulations and get streamed answers with numbered citations linked to source document passages.
+> RAG-powered regulatory intelligence for regulatory teams. Users ask questions and get streamed answers with numbered citations linked to source document passages.
 
 ---
 
@@ -294,7 +294,7 @@ messages
 
 ## MVP Knowledge Base
 
-8 target documents covering ~90% of daily regulatory affairs queries:
+Current reference corpus — 8 target documents covering ~90% of daily regulatory affairs queries:
 
 1. **Drugs & Cosmetics Act, 1940** — foundational statute
 2. **Drugs & Cosmetics Rules, 1945** — operational rules (Rule 122A, 122E, 74, etc.)
